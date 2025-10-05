@@ -177,7 +177,6 @@
     (ok true)
   )
 )
-
 ;; Purchase carbon credits
 (define-public (purchase-credits (package-id uint))
   (let (
