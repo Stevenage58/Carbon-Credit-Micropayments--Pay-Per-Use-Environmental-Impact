@@ -207,7 +207,6 @@
     (ok {credits-purchased: (get credits package), price-paid: (get price package)})
   )
 )
-
 ;; Record environmental activity (pay-per-use)
 (define-public (record-activity (activity-type (string-ascii 50)) (carbon-impact uint))
   (let (
