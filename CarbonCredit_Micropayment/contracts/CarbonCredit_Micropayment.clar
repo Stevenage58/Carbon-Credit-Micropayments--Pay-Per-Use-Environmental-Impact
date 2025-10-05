@@ -244,7 +244,6 @@
     (ok {activity-id: activity-id, credits-used: carbon-impact})
   )
 )
-
 ;; Transfer credits between users
 (define-public (transfer-credits (recipient principal) (amount uint))
   (let (
