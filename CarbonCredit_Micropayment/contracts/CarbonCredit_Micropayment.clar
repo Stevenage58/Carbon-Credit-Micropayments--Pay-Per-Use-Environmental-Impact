@@ -46,7 +46,6 @@
     verified: bool
   }
 )
-
 ;; Credit packages for purchase
 (define-map credit-packages
   uint ;; package-id
