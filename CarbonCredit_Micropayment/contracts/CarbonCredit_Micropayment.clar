@@ -145,7 +145,6 @@
 )
 
 ;; Public functions
-
 ;; Initialize contract with default credit packages
 (define-public (initialize-packages)
   (begin
