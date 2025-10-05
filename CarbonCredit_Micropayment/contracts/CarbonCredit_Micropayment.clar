@@ -343,7 +343,6 @@
     (ok (map-set credit-packages package-id (merge package {active: false})))
   )
 )
-
 ;; Withdraw contract balance (owner only)
 (define-public (withdraw (amount uint))
   (begin
